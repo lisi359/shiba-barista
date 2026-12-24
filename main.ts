@@ -3,10 +3,11 @@
 // (1024x1024) is the moment: a Shiba in apron and bow tie, tongue
 // out in concentration, pouring a rosetta into a ceramic cup on
 // the counter scale while the espresso machine steams behind. The
-// gate accepts a whole PNG or JPEG at /output/entry.png, so the
+// gate takes a whole PNG or JPEG at /output/entry.png, so this
 // program validates the shipped JPEG (magic bytes, size cap,
 // frame dimensions) and copies its bytes there unchanged. The
 // picture was generated for this entry and checked by eye first.
+// Revised in a fresh session; the rosetta pour stays the hero.
 import { copyFileSync, mkdirSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";

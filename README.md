@@ -6,4 +6,4 @@
 
 Entry for [Shiba Barista Latte Art Sprint](https://make.fun/bounty/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f).
 
-One original picture: a Shiba Inu barista in apron and bow tie pouring a rosetta into a ceramic cup. `main.ts` validates the shipped 1024x1024 JPEG and copies it to `/output/entry.png`. Run with `node main.ts`.
+Rosetta, tongue out, on the scale: one original picture of a Shiba Inu barista in apron and bow tie pouring latte art into a ceramic cup on the counter scale, espresso machine steaming behind. `main.ts` validates the shipped 1024x1024 JPEG and copies it unchanged to `/output/entry.png`. Run with `node main.ts`.
